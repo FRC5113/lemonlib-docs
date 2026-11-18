@@ -128,5 +128,5 @@ Requires kP, kI, kD, kS, kV, kG, [kA optional]
 ### create_arm_controller()
 
 Creates a profiled PID controller combined with an arm feedforward controller.
-Requires kP, kI, kD, kS, kV, kG, [kA optional]
+Requires kP, kI, kD, kS, kV, kG, [kA optional], kMaxV, kMaxA
 

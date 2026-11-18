@@ -80,14 +80,14 @@
   label: 'Vision',
   items: [
     { label: 'VisionBase', slug: 'reference/vision/visionbase' },
+    { label: 'FiducialTarget', slug: 'reference/vision/fiducialtarget' },
+    { label: 'LimelightResults', slug: 'reference/vision/limelightresults' },
+    { label: 'NullCamera', slug: 'reference/vision/nullcamera' },
     { label: 'LemonCamera', slug: 'reference/vision/lemoncamera' },
+    { label: 'PoseEstimates', slug: 'reference/vision/poseestimates' },
     { label: 'VisionUtils', slug: 'reference/vision/visionutils' },
     { label: 'photonname', slug: 'reference/vision/photonname' },
-    { label: 'Lemonlight', slug: 'reference/vision/lemonlight' },
-    { label: 'MegaTagResult', slug: 'reference/vision/megatagresult' },
-    { label: 'MegaTagStdDevs', slug: 'reference/vision/megatagstddevs' },
-    { label: 'LimelightResults', slug: 'reference/vision/limelightresults' },
-    { label: 'NullCamera', slug: 'reference/vision/nullcamera' }
+    { label: 'Lemonlight', slug: 'reference/vision/lemonlight' }
   ]
 }
                 ]

@@ -11,7 +11,15 @@ slug: reference/vision/photonname
 
 
 
-### estimate_pose_debug()
+### estimate_multi_tag_pose()
+
+
+
+### estimate_multi_tag_pose()
+
+
+
+### estimate_multi_tag_pose()
 
 
 
@@ -23,19 +31,23 @@ slug: reference/vision/photonname
 
 
 
+### estimate_single_tag_pose()
+
+
+
+### estimate_single_tag_pose()
+
+
+
+### estimate_single_tag_pose()
+
+
+
 ### get_latest_results()
 
-
+must call every loop
 
 ### has_target()
-
-
-
-### get_std_devs()
-
-
-
-### get_timestamp()
 
 
 

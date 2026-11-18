@@ -23,6 +23,30 @@ slug: reference/vision/nullcamera
 
 
 
+### estimate_multi_tag_pose()
+
+
+
+### estimate_multi_tag_pose()
+
+
+
+### estimate_multi_tag_pose()
+
+
+
+### estimate_single_tag_pose()
+
+
+
+### estimate_single_tag_pose()
+
+
+
+### estimate_single_tag_pose()
+
+
+
 ### estimate_single_tag_pose()
 
 
@@ -48,6 +72,10 @@ slug: reference/vision/nullcamera
 
 
 ### estimate_pose_debug()
+
+
+
+### update()
 
 
 
