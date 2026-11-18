@@ -75,7 +75,7 @@ slug: reference/vision/nullcamera
 
 
 
-### update()
+### add_heading_data()
 
 
 

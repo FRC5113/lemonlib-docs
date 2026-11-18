@@ -83,6 +83,7 @@
     { label: 'FiducialTarget', slug: 'reference/vision/fiducialtarget' },
     { label: 'LimelightResults', slug: 'reference/vision/limelightresults' },
     { label: 'NullCamera', slug: 'reference/vision/nullcamera' },
+    { label: 'CameraType', slug: 'reference/vision/cameratype' },
     { label: 'LemonCamera', slug: 'reference/vision/lemoncamera' },
     { label: 'PoseEstimates', slug: 'reference/vision/poseestimates' },
     { label: 'VisionUtils', slug: 'reference/vision/visionutils' },

@@ -11,10 +11,6 @@ slug: reference/vision/visionbase
 
 
 
-### is_connected()
-
-
-
 ### estimate_multi_tag_pose()
 
 
@@ -24,6 +20,10 @@ slug: reference/vision/visionbase
 
 
 ### estimate_multi_tag_pose()
+
+
+
+### estimate_single_tag_pose()
 
 
 
@@ -47,11 +47,15 @@ slug: reference/vision/visionbase
 
 
 
+### is_connected()
+
+
+
 ### set_std_baselines()
 
 
 
-### camera_exists()
+### add_heading_data()
 
 
 

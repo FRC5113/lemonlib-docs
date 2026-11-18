@@ -55,11 +55,11 @@ must call every loop
 
 
 
+### add_heading_data()
+
+
+
 ### is_connected()
-
-
-
-### camera_exists()
 
 
 

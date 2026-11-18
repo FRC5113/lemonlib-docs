@@ -59,11 +59,7 @@ slug: reference/vision/lemoncamera
 
 
 
-### camera_exists()
-
-
-
-### _check_camera_exist()
+### add_heading_data()
 
 
 
