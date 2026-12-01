@@ -1,14 +1,10 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
-import node from '@astrojs/node';
 
 export default defineConfig({
 output: 'static',
-site: 'https://www.frc5113.com',
-adapter: node({
-    mode: 'standalone'
-}),
+site: 'https://docs.frc5113.com',
 integrations: [
     starlight({
     title: 'LemonLib documentation',
