@@ -4,7 +4,7 @@ import starlight from '@astrojs/starlight';
 import node from '@astrojs/node';
 
 export default defineConfig({
-output: 'server',
+output: 'static',
 site: 'https://www.frc5113.com',
 adapter: node({
     mode: 'standalone'
