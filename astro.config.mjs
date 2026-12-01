@@ -6,6 +6,7 @@
 
         export default defineConfig({
         output: 'server',
+        site: 'https://docs.frc5113.com'
         adapter: node({
             mode: 'standalone'
         }),
@@ -26,7 +27,7 @@
                 },
                 {
                 label: 'Reference',
-                items: [
+                items: [ 
         {
   label: 'Drive',
   items: [
