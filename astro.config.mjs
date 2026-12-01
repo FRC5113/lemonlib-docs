@@ -1,34 +1,33 @@
+// @ts-check
+import { defineConfig } from 'astro/config';
+import starlight from '@astrojs/starlight';
+import node from '@astrojs/node';
 
-        // @ts-check
-        import { defineConfig } from 'astro/config';
-        import starlight from '@astrojs/starlight';
-        import node from '@astrojs/node';
-
-        export default defineConfig({
-        output: 'server',
-        site: 'https://docs.frc5113.com',
-        adapter: node({
-            mode: 'standalone'
-        }),
-        integrations: [
-            starlight({
-            title: 'LemonLib documentation',
-            favicon: '/lemons.ico',
-            social: [
-                { icon: 'github', label: 'GitHub', href: 'https://github.com/FRC5113/LemonLib' },
-                { icon: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/frc5113/' }
-            ],
-            sidebar: [
-                {
-                label: 'Guides',
-                items: [
-                    { label: 'Install', slug: 'guides/install' }
-                ]
-                },
-                {
-                label: 'Reference',
-                items: [ 
+export default defineConfig({
+output: 'server',
+site: 'https://www.frc5113.com',
+adapter: node({
+    mode: 'standalone'
+}),
+integrations: [
+    starlight({
+    title: 'LemonLib documentation',
+    favicon: '/lemons.ico',
+    social: [
+        { icon: 'github', label: 'GitHub', href: 'https://github.com/FRC5113/LemonLib' },
+        { icon: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/frc5113/' }
+    ],
+    sidebar: [
         {
+        label: 'Guides',
+        items: [
+            { label: 'Install', slug: 'guides/install' }
+        ]
+        },
+        {
+        label: 'Reference',
+        items: [ 
+{
   label: 'Drive',
   items: [
     { label: 'SwagDrive', slug: 'reference/drive/swagdrive' },
