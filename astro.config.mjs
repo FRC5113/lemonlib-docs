@@ -6,7 +6,7 @@
 
         export default defineConfig({
         output: 'server',
-        site: 'https://docs.frc5113.com'
+        site: 'https://docs.frc5113.com',
         adapter: node({
             mode: 'standalone'
         }),
